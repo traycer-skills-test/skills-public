@@ -1,0 +1,9 @@
+name: Test run
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  ran:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "The workflow ran."
